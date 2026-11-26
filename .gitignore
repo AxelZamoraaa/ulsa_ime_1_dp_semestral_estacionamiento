@@ -39,9 +39,9 @@
 *.app
 
 # Build directories
-[Bb]uild/
-[Bb]uild-*/
-cmake-build-*/
+build/
+Build/
+build-*/
 
 # CMake generated files
 CMakeFiles/
@@ -66,3 +66,16 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Ejecutable del proyecto
+estacionamiento
+estacionamiento.exe
+a.out
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# claude files
+Claude outputs/
