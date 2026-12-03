@@ -15,3 +15,21 @@ int posicionTipo(const Estacionamiento &e, const string &nombre) {
     return -1;
 }
 
+TipoVehiculo* buscarTipo(Estacionamiento &e, const string &nombre) {
+    int pos = posicionTipo(e, nombre);
+    if (pos == -1) {
+        return nullptr;
+    }
+    return &e.catalogo[pos];
+}
+
+void mostrarTiposValidos(const Estacionamiento &e) {
+    cout << "Tipos validos: ";
+    for (int i = 0; i < NUM_TIPOS; i++) {
+        cout << e.catalogo[i].nombre;
+        if (i < NUM_TIPOS - 1) {
+            cout << ", ";
+        }
+    }
+    cout << endl;
+}
