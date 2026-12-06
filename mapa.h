@@ -15,3 +15,18 @@ void mostrarMapa(const Estacionamiento &e) {
         cout << setw(ANCHO_CAJON) << j;
     }
     cout << endl;
+    for (int i = 0; i < NUM_TIPOS; i++) {
+        cout << left << setw(ANCHO_TIPO) << e.catalogo[i].nombre << right;
+        for (int j = 0; j < MAX_CAJONES; j++) {
+            char simbolo;
+            if (j >= e.catalogo[i].capacidad) {
+                simbolo = SIMBOLO_NO_EXISTE;
+            } else if (e.cajones[i][j].ocupado) {
+                simbolo = SIMBOLO_OCUPADO;
+            } else {
+                simbolo = SIMBOLO_LIBRE;
+            }
+            cout << setw(ANCHO_CAJON) << simbolo;
+        }
+        cout << endl;
+    }
