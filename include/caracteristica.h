@@ -115,3 +115,4 @@ void mostrarVehiculosDentro(const Estacionamiento &e) {
           cout << left << setw(14) << "LOTE" << "TIPO" << endl;
               for (int i = 0; i < NUM_TIPOS; i++) {
                  for (int j = 0; j < e.catalogo[i].capacidad; j++) {
+                     if (e.cajones[i][j].ocupado) {
