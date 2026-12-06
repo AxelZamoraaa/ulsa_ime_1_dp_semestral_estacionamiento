@@ -41,3 +41,6 @@ PROCEDIMIENTO mostrarMapa(e)
 
  ¿que crees que te va servir mas en tu carrera y por que?
  Creo que lo que más me va a servir es aprender a programar y resolver problemas paso a paso, porque en la carrera de mecatrónica voy a trabajar con robots, máquinas y sistemas automáticos. La programación me ayudará a controlar estos sistemas y encontrar soluciones a diferentes problemas.
+ 
+ ¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?
+ Cambiaría mi organización y trataría de no dejar los trabajos para el último momento. También dedicaría más tiempo a practicar programación por mi cuenta y preguntaría cuando no entienda algo, para mejorar mis conocimientos y trabajar de una manera más ordenada.
