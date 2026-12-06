@@ -40,18 +40,18 @@ FUNCION registrarSalida(e)
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
 Prueba a mano: "suv-01" ocupado se convierte en SUV-01 y se libera. Si lo intento de nuevo, rechaza por lote libre. "SUV-09" y "SUV01" dan nullptr desde el módulo 4 y rechaza por formato o inexistente.
-
+Qué corregí: [escribe aquí lo que realmente te pasó o corregiste]
 
 ## 5. Reflexión del semestre
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+Aprendi a como usar github para programar y la funcion de varios codigos.
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+Mas que nada, lo que mas me va a ayudar en esta carrera de esta materia, es el como usar los programas de programacion una vez que empiece a ejercer la carrera 
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+Empezaria a esforzarme mas a la hora de programar porque sigo teniendo problemas para entenderle del todo
