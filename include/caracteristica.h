@@ -32,3 +32,34 @@ void mostrarVehiculosDentro(const Estacionamiento &e) {
            cout << "No hay vehiculos dentro." << endl;
     }
 }
+
+void mostrarEspacioPorTipo(const Estacionamiento &e) {
+    cout << endl << "--- ESPACIO POR TIPO ---" << endl;
+    cout << left << setw(12) << "TIPO" << right << setw(9) << "CAPACIDAD"
+         << setw(10) << "OCUPADOS" << setw(13) << "DISPONIBLES"
+         << setw(11) << "OCUPACION" << endl;
+
+    int totalCapacidad = 0;
+    int totalOcupados = 0;
+
+    for (int i = 0; i < NUM_TIPOS; i++) {
+        int ocupados;
+        contarOcupados(e, i, &ocupados);          // &ocupados = direccion
+        int capacidad = e.catalogo[i].capacidad;
+        int porcentaje = calcularPorcentaje(ocupados, capacidad);
+
+        cout << left << setw(12) << e.catalogo[i].nombre << right
+             << setw(9) << capacidad << setw(10) << ocupados
+             << setw(13) << capacidad - ocupados
+             << setw(10) << porcentaje << "%" << endl;
+
+        totalCapacidad += capacidad;
+        totalOcupados += ocupados;
+    }
+
+    cout << left << setw(12) << "TOTAL" << right
+         << setw(9) << totalCapacidad << setw(10) << totalOcupados
+         << setw(13) << totalCapacidad - totalOcupados
+         << setw(10) << calcularPorcentaje(totalOcupados, totalCapacidad)
+         << "%" << endl;
+}
