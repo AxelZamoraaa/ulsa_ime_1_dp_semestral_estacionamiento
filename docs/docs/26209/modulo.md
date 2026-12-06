@@ -54,4 +54,4 @@ Mas que nada, lo que mas me va a ayudar en esta carrera de esta materia, es el c
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+Empezaria a esforzarme mas a la hora de programar porque sigo teniendo problemas para entenderle del todo
