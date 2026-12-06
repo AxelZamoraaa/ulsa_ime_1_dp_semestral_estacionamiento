@@ -1,20 +1,31 @@
 #pragma once
 
-// =====================================================
-// MODULO 3: REGISTRO DE SALIDA
-// Responsable: [nombre y matricula]
-//
-// Que hace:
-//   - Pide el codigo del lote.
-//   - Obtiene el cajon de ese codigo (modulo 4).
-//   - Rechaza codigos invalidos y lotes que estan libres.
-//   - Libera el cajon y confirma la salida.
-//
-// Temas que demuestra: apuntadores, matriz.
-// Estructura obligatoria: la salida libera el cajon a traves del
-// apuntador que devuelve el modulo 4.
-// =====================================================
+// MODULO 3 (Integrante 3): Registro de salida
+#include <iostream>
+#include "estacionamiento.h"
+#include "codigos_lote.h"
+#include "utilerias.h"
+using namespace std;
 
+// Registra una salida. Devuelve el cajon liberado o nullptr si hubo rechazo.
+Cajon* registrarSalida(Estacionamiento &e) {
+    string codigo = aMayusculas(leerCadena("Codigo del lote (ej. SUV-01): "));
+
+    Cajon *cajon = codigoACajon(e, codigo);
+    if (cajon == nullptr) {
+        cout << "Rechazado: codigo con formato incorrecto o lote inexistente." << endl;
+        return nullptr;
+    }
+    if (!cajon->ocupado) {
+        cout << "Rechazado: el lote " << codigo << " esta libre." << endl;
+        return nullptr;
+    }
+
+    cajon->ocupado = false;      // se libera a traves del apuntador
+    cout << "Salida registrada." << endl;
+    cout << "Lote liberado: " << codigo << endl;
+    return cajon;
+}
 #include <iostream>
 #include <string>
 
