@@ -26,6 +26,7 @@ FUNCION registrarSalida(e)
  LEER codigo y convertir a mayusculas
   cajon = codigoACajon(e, codigo)
    SI cajon == nullptr ENTONCES
+    IMPRIMIR "formato incorrecto o lote inexistente"
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
