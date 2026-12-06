@@ -109,3 +109,4 @@ void mostrarReporteOcupacion(const Estacionamiento &e) {
     mostrarEspacioPorTipo(e);
 }
 
+void mostrarVehiculosDentro(const Estacionamiento &e) {
