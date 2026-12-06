@@ -46,11 +46,11 @@ Qué corregí: [escribe aquí lo que realmente te pasó o corregiste]
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+Aprendi a como usar github para programar y la funcion de varios codigos.
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+Mas que nada, lo que mas me va a ayudar en esta carrera de esta materia, es el como usar los programas de programacion una vez que empiece a ejercer la carrera 
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
