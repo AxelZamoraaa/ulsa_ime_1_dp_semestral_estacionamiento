@@ -27,6 +27,7 @@ FUNCION registrarSalida(e)
   cajon = codigoACajon(e, codigo)
    SI cajon == nullptr ENTONCES
     IMPRIMIR "formato incorrecto o lote inexistente"
+    REGRESAR nullptr
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
