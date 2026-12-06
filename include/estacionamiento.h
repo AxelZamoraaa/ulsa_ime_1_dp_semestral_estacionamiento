@@ -88,3 +88,9 @@ struct Cajon {
     int fila;
     int columna;
 };
+
+// Todo el programa vive aqui (se declara UNA vez en main)
+struct Estacionamiento {
+      TipoVehiculo catalogo[NUM_TIPOS];          // arreglo de registros
+        Cajon cajones[NUM_TIPOS][MAX_CAJONES];     // matriz de registros
+};
