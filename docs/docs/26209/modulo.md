@@ -22,7 +22,12 @@ registrarSalida(Estacionamiento &e): recibe el estacionamiento por referencia y 
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[Inserta aquí tu respuesta]
+FUNCION registrarSalida(e)
+ LEER codigo y convertir a mayusculas
+  cajon = codigoACajon(e, codigo)
+   SI cajon == nullptr ENTONCES
+    IMPRIMIR "formato incorrecto o lote inexistente"
+    REGRESAR nullptr
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
