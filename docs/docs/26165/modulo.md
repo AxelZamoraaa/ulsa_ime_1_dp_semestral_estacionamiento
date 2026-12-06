@@ -33,3 +33,10 @@ PROCEDIMIENTO mostrarMapa(e)
     ¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?
 
  con el estacionamiento vacío, SUV muestra ". . -", SEDAN ". . -" y COMPACTO ". . .". Con dos SUV dentro, la fila SUV muestra "X X -".
+
+ 5. Reflexion del semestre
+
+ ¿Que aprendiste en este proyecto?
+ Aprendí a trabajar con archivos separados y a organizar mejor el código. También aprendí a utilizar ciclos, condiciones y funciones para mostrar información ordenada. Además, entendí la importancia de trabajar en equipo y de conectar los diferentes módulos para que el programa funcione.
+
+ 
