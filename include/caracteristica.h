@@ -99,3 +99,8 @@
 // 5. ¿Que muestra el reporte si no hay vehiculos?
 
 // ---------- Escriban aqui sus funciones ----------
+
+// Porcentaje entero: se multiplica primero por 100 para no perder decimales
+int calcularPorcentaje(int ocupados, int capacidad) {
+    return ocupados * 100 / capacidad;
+}
