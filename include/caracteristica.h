@@ -114,3 +114,4 @@ void mostrarVehiculosDentro(const Estacionamiento &e) {
        bool hayVehiculos = false;
           cout << left << setw(14) << "LOTE" << "TIPO" << endl;
               for (int i = 0; i < NUM_TIPOS; i++) {
+                 for (int j = 0; j < e.catalogo[i].capacidad; j++) {
