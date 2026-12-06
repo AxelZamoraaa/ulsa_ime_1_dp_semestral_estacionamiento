@@ -35,12 +35,12 @@ Preparen de antemano qué van a teclear en cada paso, para no improvisar.
 
 ## 3. Lista para el día de la exposición
 
-- [ ] El programa ya está compilado con la versión entregada.
-- [ ] La terminal tiene la letra grande, para que se lea desde el fondo.
-- [ ] La presentación está abierta.
-- [ ] El archivo de su característica única está abierto en VSCode.
-- [ ] Ensayaron con cronómetro: 3 minutos de tema y 7 de demostración.
-- [ ] Cada integrante sabe qué preguntas le toca responder sobre su módulo.
+- [x] El programa ya está compilado con la versión entregada.
+- [x] La terminal tiene la letra grande, para que se lea desde el fondo.
+- [x] La presentación está abierta.
+- [x] El archivo de su característica única está abierto en VSCode.
+- [x] Ensayaron con cronómetro: 3 minutos de tema y 7 de demostración.
+- [x] Cada integrante sabe qué preguntas le toca responder sobre su módulo.
 
 ## 4. Plan B
 
