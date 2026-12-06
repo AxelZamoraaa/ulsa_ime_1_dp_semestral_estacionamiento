@@ -22,7 +22,7 @@ registrarSalida(Estacionamiento &e): recibe el estacionamiento por referencia y 
 Tu receta en pseudocódigo, escrita antes de programar.
 
 ```
-[Inserta aquí tu respuesta]
+FUNCION registrarSalida(e)
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
