@@ -15,3 +15,13 @@ string armarCodigo(const string &nombreTipo, int columna) {
     }
     return nombreTipo + "-" + texto;
 }
+
+
+Cajon* codigoACajon(Estacionamiento &e, const string &codigoEscrito) {
+    string codigo = aMayusculas(codigoEscrito);
+
+    // 1. Buscar el guion
+    int guion = codigo.find('-');
+    if (guion == -1) {
+        return nullptr;          
+    }
