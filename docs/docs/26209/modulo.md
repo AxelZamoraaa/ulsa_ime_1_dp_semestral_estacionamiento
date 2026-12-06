@@ -39,7 +39,7 @@ FUNCION registrarSalida(e)
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+Prueba a mano: "suv-01" ocupado se convierte en SUV-01 y se libera. Si lo 
 
 ## 5. Reflexión del semestre
 
