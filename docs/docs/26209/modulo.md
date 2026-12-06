@@ -29,6 +29,7 @@ FUNCION registrarSalida(e)
     IMPRIMIR "formato incorrecto o lote inexistente"
     REGRESAR nullptr
     SI cajon NO esta ocupado ENTONCES
+    IMPRIMIR "el lote esta libre"
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
