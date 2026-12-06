@@ -88,3 +88,6 @@ struct Cajon {
     int fila;
     int columna;
 };
+
+// Todo el programa vive aqui (se declara UNA vez en main)
+struct Estacionamiento {
