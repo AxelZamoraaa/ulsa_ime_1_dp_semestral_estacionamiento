@@ -9,7 +9,7 @@
 
 ¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
 
-Este módulo registra la salida de un vehículo. El usuario teclea el código del lote, el módulo obtiene el cajón correspondiente y lo libera. Rechaza la 
+Este módulo registra la salida de un vehículo. El usuario teclea el código del lote, el módulo obtiene el cajón correspondiente y lo libera. Rechaza la salida si el código tiene formato incorrecto, si el lote no existe o si el lote ya está libre.
 
 ## 3. Entradas y salidas
 
