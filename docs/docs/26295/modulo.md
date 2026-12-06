@@ -47,12 +47,12 @@ Qué corregí: algunos de los datos del codigo no se veian reflejados en el main
 
 **¿Qué aprendiste en este proyecto?**
 
-[Inserta aquí tu respuesta]
+A saber el como a partir de un proyecto muy basico que hicimos al principio, a el poder cambiarlo a apuntadores y que incluso se vea mejor y mas limpio
 
 **De todo lo que aprendiste en el semestre, ¿qué crees que te va a servir más en tu carrera y por qué?**
 
-[Inserta aquí tu respuesta]
+El saber a hacer los procesos para cada cosa ya que eso me va a servir para tener un orden en lo que llegue a crear o a construir
 
 **¿Qué cambiarías de tu forma de trabajar para el siguiente semestre?**
 
-[Inserta aquí tu respuesta]
+Empezar las cosas desde antes y no tener que hacerlo tan apresurando aunque tenia el tiempo para hacerlo tranquilo
