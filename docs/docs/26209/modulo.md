@@ -32,7 +32,7 @@ FUNCION registrarSalida(e)
     IMPRIMIR "el lote esta libre"
      REGRESAR nullptr
       cajon.ocupado = falso
-      
+       IMPRIMIR "Salida registrada" y el codigo
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
