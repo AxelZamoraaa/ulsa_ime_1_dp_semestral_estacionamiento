@@ -11,7 +11,7 @@ string armarCodigo(const string &nombreTipo, int columna) {
     int numero = columna + 1;
     string texto = to_string(numero);
     if (numero < 10) {
-        texto = "0" + texto;     // agrega el cero al inicio
+        texto = "0" + texto;     
     }
     return nombreTipo + "-" + texto;
 }
@@ -25,3 +25,8 @@ Cajon* codigoACajon(Estacionamiento &e, const string &codigoEscrito) {
     if (guion == -1) {
         return nullptr;          
     }
+
+    string nombreTipo = codigo.substr(0, guion);
+    string textoNumero = codigo.substr(guion + 1);
+
+    
