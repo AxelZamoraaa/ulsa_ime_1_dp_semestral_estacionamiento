@@ -39,3 +39,15 @@ struct Estacionamiento {
       TipoVehiculo catalogo[NUM_TIPOS];         
         Cajon cajones[NUM_TIPOS][MAX_CAJONES];    
 };
+
+void iniciarEstacionamiento(Estacionamiento &e) {
+    for (int i = 0; i < NUM_TIPOS; i++) {
+        e.catalogo[i].nombre = NOMBRES_INICIALES[i];
+        e.catalogo[i].capacidad = CAPACIDADES_INICIALES[i];
+        for (int j = 0; j < MAX_CAJONES; j++) {
+            e.cajones[i][j].ocupado = false;
+            e.cajones[i][j].fila = i;
+            e.cajones[i][j].columna = j;
+        }
+    }
+}
