@@ -108,3 +108,6 @@ void mostrarReporteOcupacion(const Estacionamiento &e) {
     mostrarVehiculosDentro(e);
     mostrarEspacioPorTipo(e);
 }
+
+// Todo el programa vive aqui (se declara UNA vez en main)
+struct Estacionamiento {
