@@ -104,3 +104,7 @@
 int calcularPorcentaje(int ocupados, int capacidad) {
     return ocupados * 100 / capacidad;
 }
+void mostrarReporteOcupacion(const Estacionamiento &e) {
+    mostrarVehiculosDentro(e);
+    mostrarEspacioPorTipo(e);
+}
