@@ -31,6 +31,8 @@ FUNCION registrarSalida(e)
     SI cajon NO esta ocupado ENTONCES
     IMPRIMIR "el lote esta libre"
      REGRESAR nullptr
+      cajon.ocupado = falso
+      
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
