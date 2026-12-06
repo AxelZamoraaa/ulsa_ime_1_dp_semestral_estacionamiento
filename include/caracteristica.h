@@ -118,3 +118,4 @@ void mostrarVehiculosDentro(const Estacionamiento &e) {
                      if (e.cajones[i][j].ocupado) {
                          cout << setw(14) << armarCodigo(e.catalogo[i].nombre, j)
                             << e.catalogo[i].nombre << endl;
+                             hayVehiculos = true;
