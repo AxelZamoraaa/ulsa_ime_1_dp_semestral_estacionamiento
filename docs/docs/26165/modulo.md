@@ -29,3 +29,7 @@ PROCEDIMIENTO mostrarMapa(e)
             IMPRIMIR simbolo
         SALTO DE LINEA
     IMPRIMIR leyenda
+
+    ¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?
+
+ con el estacionamiento vacío, SUV muestra ". . -", SEDAN ". . -" y COMPACTO ". . .". Con dos SUV dentro, la fila SUV muestra "X X -".
