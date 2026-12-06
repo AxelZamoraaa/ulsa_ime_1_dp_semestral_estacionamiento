@@ -3,3 +3,8 @@
 #include <iomanip>
 #include "estacionamiento.h"
 using namespace std;
+const char SIMBOLO_OCUPADO = 'X';
+const char SIMBOLO_LIBRE = '.';
+const char SIMBOLO_NO_EXISTE = '-';
+const int ANCHO_TIPO = 12;
+const int ANCHO_CAJON = 3;
