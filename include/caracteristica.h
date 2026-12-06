@@ -123,3 +123,6 @@ void mostrarVehiculosDentro(const Estacionamiento &e) {
         }
     }
     if (!hayVehiculos) {
+           cout << "No hay vehiculos dentro." << endl;
+    }
+}
