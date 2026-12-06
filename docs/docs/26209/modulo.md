@@ -39,7 +39,8 @@ FUNCION registrarSalida(e)
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-Prueba a mano: "suv-01" ocupado se convierte en SUV-01 y se libera. Si lo 
+Prueba a mano: "suv-01" ocupado se convierte en SUV-01 y se libera. Si lo intento de nuevo, rechaza por lote libre. "SUV-09" y "SUV01" dan nullptr desde el módulo 4 y rechaza por formato o inexistente.
+
 
 ## 5. Reflexión del semestre
 
