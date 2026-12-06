@@ -74,3 +74,17 @@ const TipoVehiculo CATALOGO_INICIAL[NUM_TIPOS] = {
 
 // ---------- Funciones comunes (equipo) ----------
 // Escriban aqui las funciones que varios modulos comparten.
+
+// ---------- REGISTROS (TDA) ----------
+// Un tipo de vehiculo: su nombre y cuantos cajones tiene su zona
+struct TipoVehiculo {
+    string nombre;
+    int capacidad;
+};
+
+// Un cajon de estacionamiento: si esta ocupado y su posicion en la matriz
+struct Cajon {
+    bool ocupado;
+    int fila;
+    int columna;
+};
