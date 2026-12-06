@@ -33,27 +33,3 @@ Cajon* registrarSalida(Estacionamiento &e) {
 #include "estacionamiento.h"
 #include "codigos_lote.h"
 
-// ---------- Antes de programar, responde en tu receta ----------
-//
-// 1. ¿Que casos de rechazo hay? Piensa en un codigo mal escrito, un lote
-//    que no existe y un lote que esta libre. ¿Cuales detecta el modulo 4
-//    y cual detectas tu? Los dos primeros pueden compartir mensaje; el
-//    lote libre tiene el suyo.
-// 2. Si el modulo 4 te devuelve nullptr, ¿que significa?
-// 3. ¿Que cambia en el cajon cuando el vehiculo sale? ¿Que datos conviene
-//    conservar, aunque el cajon ya este libre?
-// 4. ¿Por que no necesitas recorrer la matriz en este modulo?
-//
-// ---------- Conexion con la caracteristica unica ----------
-//
-// Algunas caracteristicas necesitan actuar justo despues de una salida
-// (por ejemplo, calcular el tiempo o imprimir un ticket). Esa conexion
-// se escribe en main.cpp, no en este archivo.
-//
-// PISTA: igual que en la entrada, ¿que conviene que devuelva tu funcion
-//        principal para que main.cpp pueda conectarla?
-// PISTA: si al liberar el cajon borras todos sus datos, ¿podra la
-//        caracteristica unica saber cuando entro el vehiculo o de que
-//        tipo era?
-//
-// ---------- Escribe aqui tus funciones ----------
