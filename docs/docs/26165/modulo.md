@@ -14,3 +14,22 @@ Este módulo muestra el mapa del estacionamiento. Con X indica los cajones ocupa
 mostrarMapa(const Estacionamiento &e): recibe el estacionamiento por referencia constante porque solo lo lee. No devuelve nada. Imprime el encabezado con los números de columna, una fila por tipo (TIPO de 12 caracteres a la izquierda y cada cajón de 3 a la derecha) y la leyenda de símbolos.
 
 No lee nada del teclado.
+
+4. Receta
+
+PROCEDIMIENTO mostrarMapa(e)
+    IMPRIMIR titulo
+    IMPRIMIR "TIPO" y los numeros de columna del 1 a MAX_CAJONES
+    PARA i DESDE 0 HASTA NUM_TIPOS - 1
+        IMPRIMIR nombre del tipo
+        PARA j DESDE 0 HASTA MAX_CAJONES - 1
+            SI j >= capacidad del tipo ENTONCES simbolo = '-'
+            SINO SI cajon[i][j] esta ocupado ENTONCES simbolo = 'X'
+            SINO simbolo = '.'
+            IMPRIMIR simbolo
+        SALTO DE LINEA
+    IMPRIMIR leyenda
+
+    ¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?
+
+ con el estacionamiento vacío, SUV muestra ". . -", SEDAN ". . -" y COMPACTO ". . .". Con dos SUV dentro, la fila SUV muestra "X X -".
