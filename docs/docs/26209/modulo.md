@@ -1,21 +1,21 @@
 ## 1. Autor
 
-**Nombre:** [Inserta aquí tu respuesta]  
-**Matrícula:** [Inserta aquí tu respuesta]  
-**Módulo:** [Inserta aquí tu respuesta]  
-**Archivo de código:** [Inserta aquí tu respuesta]
+**Nombre:** Emilio Guillermo Gonzalez Viesca  
+**Matrícula:** 26209
+**Módulo:** 3. Registro de salida    
+**Archivo de código:**  include/salida.h
 
 ## 2. Propósito
 
 ¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
 
-[Inserta aquí tu respuesta]
+Este módulo registra la salida de un vehículo. El usuario teclea el código del lote, el módulo obtiene el cajón correspondiente y lo libera. Rechaza la salida si el código tiene formato incorrecto, si el lote no existe o si el lote ya está libre.
 
 ## 3. Entradas y salidas
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
 
-[Inserta aquí tu respuesta]
+registrarSalida(Estacionamiento &e): recibe el estacionamiento por referencia y lee el código del teclado. Devuelve un apuntador al cajón liberado o nullptr si hubo rechazo. Imprime "Salida registrada." y "Lote liberado: CODIGO", o un mensaje de rechazo(uno para formato o lote inexistente y otro para lote libre).
 
 ## 4. Receta
 
