@@ -1,9 +1,9 @@
 ## 1. Autor
 
-**Nombre:** [Inserta aquí tu respuesta]  
-**Matrícula:** [Inserta aquí tu respuesta]  
-**Módulo:** [Inserta aquí tu respuesta]  
-**Archivo de código:** [Inserta aquí tu respuesta]
+**Nombre:** Emilio Guillermo Gonzalez Viesca  
+**Matrícula:** 26209
+**Módulo:** 3. Registro de salida    
+**Archivo de código:**  include/salida.h
 
 ## 2. Propósito
 
