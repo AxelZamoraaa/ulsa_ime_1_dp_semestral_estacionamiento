@@ -15,7 +15,7 @@ Este módulo registra la salida de un vehículo. El usuario teclea el código de
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
 
-[Inserta aquí tu respuesta]
+registrarSalida(Estacionamiento &e): recibe el estacionamiento por referencia y lee el código del teclado.
 
 ## 4. Receta
 
