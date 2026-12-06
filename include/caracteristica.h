@@ -111,3 +111,4 @@ void mostrarReporteOcupacion(const Estacionamiento &e) {
 
 void mostrarVehiculosDentro(const Estacionamiento &e) {
      cout << "--- VEHICULOS DENTRO ---" << endl;
+       bool hayVehiculos = false;
