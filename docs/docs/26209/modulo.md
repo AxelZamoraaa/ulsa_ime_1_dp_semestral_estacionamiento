@@ -9,7 +9,7 @@
 
 ¿Qué hace tu módulo y para qué le sirve a quien usa el programa?
 
-[Inserta aquí tu respuesta]
+Este módulo registra la salida de un vehículo. El usuario teclea el código 
 
 ## 3. Entradas y salidas
 
