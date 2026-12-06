@@ -29,4 +29,22 @@ Cajon* codigoACajon(Estacionamiento &e, const string &codigoEscrito) {
     string nombreTipo = codigo.substr(0, guion);
     string textoNumero = codigo.substr(guion + 1);
 
-    
+    if (textoNumero.size() != 2) {
+        return nullptr;
+    }
+    if (!isdigit(textoNumero[0]) || !isdigit(textoNumero[1])) {
+        return nullptr;
+    }
+    int numero = stoi(textoNumero);
+
+    // 4. El tipo debe existir
+    int fila = posicionTipo(e, nombreTipo);
+    if (fila == -1) {
+        return nullptr;
+    }
+
+     if (numero < 1 || numero > e.catalogo[fila].capacidad) {
+        return nullptr;
+    }
+    return &e.cajones[fila][numero - 1];
+}
