@@ -28,6 +28,7 @@ FUNCION registrarSalida(e)
    SI cajon == nullptr ENTONCES
     IMPRIMIR "formato incorrecto o lote inexistente"
     REGRESAR nullptr
+    SI cajon NO esta ocupado ENTONCES
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
