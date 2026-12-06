@@ -15,7 +15,7 @@ Este módulo registra la salida de un vehículo. El usuario teclea el código de
 
 ¿Qué recibe tu módulo (parámetros y datos del teclado) y qué produce (lo que imprime o devuelve)?
 
-registrarSalida(Estacionamiento &e): recibe el estacionamiento por referencia y lee el código del teclado. Devuelve un apuntador al cajón liberado o nullptr si hubo rechazo. Imprime "Salida registrada." y "Lote liberado: CODIGO", o un mensaje de rechazo
+registrarSalida(Estacionamiento &e): recibe el estacionamiento por referencia y lee el código del teclado. Devuelve un apuntador al cajón liberado o nullptr si hubo rechazo. Imprime "Salida registrada." y "Lote liberado: CODIGO", o un mensaje de rechazo(uno para formato o lote inexistente y otro para lote libre).
 
 ## 4. Receta
 
