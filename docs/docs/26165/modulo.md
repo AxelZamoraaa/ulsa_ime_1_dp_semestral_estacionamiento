@@ -39,4 +39,5 @@ PROCEDIMIENTO mostrarMapa(e)
  ¿Que aprendiste en este proyecto?
  Aprendí a trabajar con archivos separados y a organizar mejor el código. También aprendí a utilizar ciclos, condiciones y funciones para mostrar información ordenada. Además, entendí la importancia de trabajar en equipo y de conectar los diferentes módulos para que el programa funcione.
 
- 
+ ¿que crees que te va servir mas en tu carrera y por que?
+ Creo que lo que más me va a servir es aprender a programar y resolver problemas paso a paso, porque en la carrera de mecatrónica voy a trabajar con robots, máquinas y sistemas automáticos. La programación me ayudará a controlar estos sistemas y encontrar soluciones a diferentes problemas.
