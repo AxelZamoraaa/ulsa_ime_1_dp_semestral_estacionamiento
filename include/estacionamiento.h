@@ -91,3 +91,4 @@ struct Cajon {
 
 // Todo el programa vive aqui (se declara UNA vez en main)
 struct Estacionamiento {
+      TipoVehiculo catalogo[NUM_TIPOS];          // arreglo de registros
