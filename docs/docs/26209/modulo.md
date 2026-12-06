@@ -24,6 +24,7 @@ Tu receta en pseudocódigo, escrita antes de programar.
 ```
 FUNCION registrarSalida(e)
  LEER codigo y convertir a mayusculas
+  cajon = codigoACajon(e, codigo)
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
