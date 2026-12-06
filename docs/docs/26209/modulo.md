@@ -28,11 +28,19 @@ FUNCION registrarSalida(e)
    SI cajon == nullptr ENTONCES
     IMPRIMIR "formato incorrecto o lote inexistente"
     REGRESAR nullptr
+    SI cajon NO esta ocupado ENTONCES
+    IMPRIMIR "el lote esta libre"
+     REGRESAR nullptr
+      cajon.ocupado = falso
+       IMPRIMIR "Salida registrada" y el codigo
+       REGRESAR cajon
+
 ```
 
 **¿Probaste tu receta a mano con los datos del escenario? ¿Qué corregiste?**
 
-[Inserta aquí tu respuesta]
+Prueba a mano: "suv-01" ocupado se convierte en SUV-01 y se libera. Si lo intento de nuevo, rechaza por lote libre. "SUV-09" y "SUV01" dan nullptr desde el módulo 4 y rechaza por formato o inexistente.
+
 
 ## 5. Reflexión del semestre
 
