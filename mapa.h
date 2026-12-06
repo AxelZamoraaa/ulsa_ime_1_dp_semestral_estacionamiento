@@ -30,3 +30,6 @@ void mostrarMapa(const Estacionamiento &e) {
         }
         cout << endl;
     }
+    cout << endl << SIMBOLO_OCUPADO << ": ocupado   " << SIMBOLO_LIBRE
+         << ": libre   " << SIMBOLO_NO_EXISTE << ": no existe" << endl;
+}
