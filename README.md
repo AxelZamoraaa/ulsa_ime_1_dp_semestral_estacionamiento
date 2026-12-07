@@ -431,9 +431,9 @@ Enlace a la documentación de cada integrante.
 | Módulo | Documentación |
 | --- | --- |
 | 1 | docs/26295/modulo.md |
-| 2 | docs/26159/modulo.md |
+| 2 | docs/26160/modulo.md |
 | 3 | docs/26209/modulo.md |
-| 4 | docs/26160/modulo.md |
+| 4 | docs/26159/modulo.md |
 | 5 | docs/26165/modulo.md |
 
 <!-- En equipos de cinco, la fila 6 enlaza a docs/modulo_6/modulo.md. -->
@@ -443,8 +443,3 @@ Enlace a la documentación de cada integrante.
 **Presentación del tema académico:** demo/codigo_reutilizable.pdf
 
 **¿Quién presenta cada parte?**
-
-| Parte | Integrante |
-| --- | --- |
-| Tema académico | NOMBRE_1 y NOMBRE_2 |
-| Demostración | NOMBRE_3, NOMBRE_4 y NOMBRE_5 |
